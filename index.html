@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daisy · 数学系阿纯 — 作品与 Skill</title>
+<meta name="description" content="Daisy（数学系阿纯）的个人网站：产品、vibe coding 作品，和一间可以直接下载的 Skill 商店。">
+<meta property="og:title" content="Daisy · 数学系阿纯">
+<meta property="og:description" content="写代码，讲故事，把场子撑起来。产品、vibe coding 作品与 Skill 商店。">
+<meta property="og:image" content="assets/shots/northlight.jpg">
+<meta name="theme-color" content="#F3F0E8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316140F'/%3E%3Cg fill='none' stroke='%23F3F0E8' stroke-width='2.2'%3E%3Cellipse cx='32' cy='32' rx='7' ry='21'/%3E%3Cellipse cx='32' cy='32' rx='7' ry='21' transform='rotate(60 32 32)'/%3E%3Cellipse cx='32' cy='32' rx='7' ry='21' transform='rotate(120 32 32)'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='4' fill='%23C45C66'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Serif+SC:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="回到顶部">
+    <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="2.4">
+        <ellipse cx="32" cy="32" rx="7" ry="22"/>
+        <ellipse cx="32" cy="32" rx="7" ry="22" transform="rotate(60 32 32)"/>
+        <ellipse cx="32" cy="32" rx="7" ry="22" transform="rotate(120 32 32)"/>
+      </g>
+      <circle cx="32" cy="32" r="4.5" class="brand-dot"/>
+    </svg>
+    <span class="brand-name">Daisy<i>阿纯</i></span>
+  </a>
+  <nav class="nav-links" id="tabs" aria-label="主导航">
+    <span class="nav-ind" aria-hidden="true"></span>
+    <a href="#works" data-nav="works">作品</a>
+    <a href="#skills" data-nav="skills">Skill</a>
+    <a href="#about" data-nav="about">经历</a>
+  </nav>
+  <a class="nav-gh" href="https://github.com/Daisy-achun" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+</header>
+
+<main>
+
+  <!-- ============ 开头：我是谁 ============ -->
+  <section class="hero" id="top">
+    <div class="hero-inner wrap">
+      <div class="hero-copy">
+        <p class="hello">
+          <img src="https://avatars.githubusercontent.com/u/140527484?v=4" alt="" width="40" height="40" onerror="this.remove()">
+          <span><span id="greet">你好</span>，欢迎来逛</span>
+          <b>数学系阿纯</b>
+        </p>
+        <h1 class="hero-title">
+          <span class="line"><span>我是 Daisy，</span></span>
+          <span class="line"><span>一个<button class="role-word" id="role-word" type="button" data-cursor="换一个" aria-label="换一个身份看看"><span id="role-text"></span></button>。</span></span>
+        </h1>
+        <p class="hero-lede" id="role-line" aria-live="polite"></p>
+        <div class="hero-cta">
+          <a class="btn btn-ink" href="#works">作品集 <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#skills">Skill 商店</a>
+          <a class="btn btn-ghost" href="#about">我的经历</a>
+        </div>
+        <p class="hero-awards" id="awards"></p>
+      </div>
+      <div class="hero-figure">
+        <canvas id="rose" data-cursor="点 · 拖" aria-hidden="true"></canvas>
+        <p class="hero-formula" aria-hidden="true"><span>r = cos(kθ)</span><span class="hero-hint">点一下换一朵，拖动调 k</span><span id="rose-k">k = 6.000</span></p>
+      </div>
+    </div>
+    <div class="hero-roles wrap" id="roles" role="tablist" aria-label="我的几个身份"></div>
+  </section>
+
+  <!-- ============ 作品集 ============ -->
+  <section class="works" id="works">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-no">01 — 作品集</p>
+        <h2 class="sec-title">做出来的东西</h2>
+        <p class="sec-note">产品、游戏、互动网页和一些实验。有在线版本的，都能点进预览页直接试。</p>
+      </header>
+      <div class="chips works-chips reveal" id="work-chips" role="tablist" aria-label="作品分类"></div>
+      <div class="spot-grid" id="spotlight"></div>
+      <div class="index-head reveal">
+        <p class="index-title">全部作品 <span id="index-count"></span></p>
+      </div>
+      <ol class="index" id="index"></ol>
+    </div>
+  </section>
+
+  <!-- ============ Skill 商店 ============ -->
+  <section class="store" id="skills">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-no">02 — Skill 商店</p>
+        <h2 class="sec-title">拿去用</h2>
+        <p class="sec-note">我在用的 Agent Skill，适用于 Claude Code、Cursor 和 Codex。全部免费，点「获取」下载，或复制一行命令安装。</p>
+      </header>
+      <div id="store-hero"></div>
+      <div class="store-bar reveal">
+        <div class="chips" id="skill-chips" role="tablist" aria-label="Skill 分类"></div>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input id="skill-search" type="search" placeholder="搜索 Skill" autocomplete="off" aria-label="搜索 Skill">
+        </label>
+      </div>
+      <div class="store-grid" id="store-grid"></div>
+      <p class="store-empty" id="store-empty" hidden>没有找到匹配的 Skill。</p>
+    </div>
+  </section>
+
+  <!-- ============ 经历 ============ -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-no">03 — 经历</p>
+        <h2 class="sec-title">能自己出货，<br>也能把故事讲完。</h2>
+      </header>
+      <div class="about-body" id="about-body"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot" data-dark>
+  <div class="wrap">
+    <p class="foot-big">build · ship · <em>gather people</em></p>
+    <div class="foot-row">
+      <p>© 2026 Daisy · 数学系阿纯</p>
+      <p class="foot-egg">彩蛋：在键盘上敲 <kbd>daisy</kbd></p>
+      <p class="foot-links js-links"></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ PREVIEW PAGE ============ -->
+<div class="pv" id="pv" hidden role="dialog" aria-modal="true" aria-labelledby="pv-title">
+  <div class="pv-bar">
+    <button class="pv-back" id="pv-back" type="button"><span aria-hidden="true">←</span> 返回</button>
+    <div class="pv-heading">
+      <span class="pv-no" id="pv-no"></span>
+      <strong id="pv-title"></strong>
+      <span class="pv-en" id="pv-en"></span>
+    </div>
+    <div class="pv-tools">
+      <div class="seg" id="pv-device" role="group" aria-label="预览尺寸">
+        <button type="button" data-device="desktop" class="on">桌面</button>
+        <button type="button" data-device="phone">手机</button>
+      </div>
+      <button class="pv-icon" id="pv-reload" type="button" title="重新加载" aria-label="重新加载">
+        <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 4v5h-5"/></svg>
+      </button>
+      <button class="pv-icon" id="pv-full" type="button" title="全屏" aria-label="全屏">
+        <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      </button>
+      <a class="btn btn-paper btn-sm" id="pv-open" target="_blank" rel="noopener">打开原站 <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <div class="pv-body">
+    <div class="pv-stage" id="pv-stage">
+      <div class="frame" id="pv-frame" data-device="desktop">
+        <div class="frame-bar">
+          <span class="lights"><i></i><i></i><i></i></span>
+          <span class="frame-url" id="pv-url"></span>
+        </div>
+        <div class="frame-view" id="pv-view"></div>
+      </div>
+    </div>
+    <aside class="pv-side" id="pv-side"></aside>
+  </div>
+</div>
+
+<!-- ============ SKILL SHEET ============ -->
+<div class="sheet-wrap" id="sheet" hidden>
+  <div class="sheet-scrim" data-close></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-name" id="sheet-card"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="peek" id="peek" aria-hidden="true"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
