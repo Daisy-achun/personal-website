@@ -61,7 +61,7 @@ const ROLES = [
   },
 ];
 
-/* cat: game | product | web | data | research
+/* cat: game | product | web | data
    fit: [宽, 高] 预览页里这个作品至少需要的画面尺寸，放不下时整体等比缩小 */
 const WORKS = [
   /* ---------- 游戏（Fable 5.2 + Tripo） ---------- */
@@ -204,21 +204,6 @@ const WORKS = [
     tone: 200,
   },
   {
-    id: 'pairread',
-    cat: 'product',
-    title: 'PairRead',
-    en: 'Bilingual Reading Notes',
-    kind: 'iOS · 阅读',
-    desc: '海外信息的双语阅读笔记：中英对照，划线，记想法。',
-    long: '抓取一篇外文文章，变成中英对照的阅读页；支持划线、记录想法和分段翻译流水线，把外文输入沉淀成可以回看的笔记。',
-    highlights: ['中英逐段对照阅读', '划线与想法记录', 'Swift 原生'],
-    tags: ['iOS', 'Swift', '阅读'],
-    repo: 'PairRead',
-    branch: 'ios-swift',
-    glyph: '读',
-    tone: 150,
-  },
-  {
     id: 'knowledge-daily',
     cat: 'product',
     title: '知乎趣报',
@@ -231,62 +216,6 @@ const WORKS = [
     repo: 'knowledge-daily',
     glyph: '报',
     tone: 215,
-  },
-  {
-    id: 'term-float',
-    cat: 'product',
-    title: '词浮',
-    en: 'Term Float',
-    kind: '桌面工具',
-    desc: '桌面悬浮球：选中商业名词，立刻得到大白话解释。',
-    long: 'Electron 桌面悬浮球。选中或输入一个商业名词，马上得到一段大白话解释，并存进本地词库方便回看，边读边学商业表达。',
-    highlights: ['划词即解释', '本地词库回看', 'Electron'],
-    tags: ['桌面', 'Electron'],
-    repo: 'term-float',
-    glyph: '词',
-    tone: 265,
-  },
-  {
-    id: 'math-mentor',
-    cat: 'product',
-    title: '数学系学长',
-    en: 'Math Mentor',
-    kind: 'Agent 网站',
-    desc: '给数学系学生的学长 Agent：学习方法、就业、心理与成长。',
-    long: '一个对话 Agent 加一组可迭代的 skill，回答数学系学生最常问的那些问题：怎么学、去哪儿、心态怎么办。',
-    highlights: ['对话 Agent + 可迭代 skill', '学习方法 / 就业 / 心理 / 成长'],
-    tags: ['Agent', '教育'],
-    repo: 'math-mentor',
-    glyph: '∑',
-    tone: 345,
-  },
-  {
-    id: 'skill-platform',
-    cat: 'product',
-    title: '大学生 Skill 平台',
-    en: 'Skill Platform',
-    kind: '产品设计',
-    desc: '把兴趣探索变成可执行、可追踪的成长路径。',
-    long: '面向大学生成长的 Skill 平台设计：能力图谱、任务驱动学习与阶段性反馈，包含校园地图、专注自习室、成长分叉等多个页面原型。',
-    highlights: ['能力图谱与任务驱动学习', '校园地图 / 自习室 / 成长分叉原型'],
-    tags: ['产品设计', 'HTML'],
-    repo: 'skill-platform',
-    glyph: '树',
-    tone: 120,
-  },
-  {
-    id: 'career-compass',
-    cat: 'product',
-    title: 'Career Compass',
-    en: 'Demo',
-    kind: '职业探索',
-    desc: '用兴趣、能力与目标匹配，定位职业方向并给出下一步。',
-    long: '职业方向探索演示：通过兴趣、能力与目标的匹配逻辑，帮你快速定位潜在职业路径，并生成下一步行动建议。',
-    highlights: ['简历解析与匹配引擎', '下一步行动建议'],
-    tags: ['AI', 'JavaScript'],
-    repo: 'Career-Compass-demo',
-    glyph: '向',
-    tone: 40,
   },
 
   /* ---------- 互动网页 ---------- */
@@ -336,35 +265,6 @@ const WORKS = [
     tone: 300,
   },
 
-  /* ---------- 研究 ---------- */
-  {
-    id: 'deepfake',
-    cat: 'research',
-    title: '反语义取证',
-    en: 'Deepfake Detection Agent',
-    kind: '研究',
-    desc: '用语义显著先验与取证异常图互补搜索伪造区域。',
-    long: '反语义取证实验脚手架：语义显著先验与取证异常图互补搜索伪造区域，结合区域统计模型与 Qwen2.5-VL 做深度伪造检测验证。',
-    highlights: ['语义先验 × 取证异常图', '区域统计模型 + Qwen2.5-VL'],
-    tags: ['研究', 'Python', 'VLM'],
-    repo: 'deepfake-detection-agent',
-    glyph: '伪',
-    tone: 0,
-  },
-  {
-    id: 'transformer',
-    cat: 'research',
-    title: 'Transformer 德英翻译',
-    en: 'DE→EN Translation',
-    kind: '研究',
-    desc: '从数据预处理到训练、推理与评估的完整翻译实验。',
-    long: '基于 Transformer 的德英机器翻译实验项目，覆盖数据预处理、模型训练与推理评估流程，验证序列到序列架构在双语翻译任务上的表现。',
-    highlights: ['完整的训练与评估流程', 'PyTorch'],
-    tags: ['研究', 'Python', 'NLP'],
-    repo: 'transfomer',
-    glyph: 'Aa',
-    tone: 235,
-  },
 ];
 
 const WORK_CATS = [
@@ -373,7 +273,6 @@ const WORK_CATS = [
   { id: 'product', label: '产品' },
   { id: 'web', label: '互动网页' },
   { id: 'data', label: '数据看板' },
-  { id: 'research', label: '研究' },
 ];
 
 /* ------------------------------------------------------------------
